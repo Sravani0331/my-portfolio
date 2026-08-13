@@ -1,0 +1,437 @@
+.projects-section {
+  padding: 100px 0;
+  background: #f6f8fc;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 70px;
+
+  span {
+    display: inline-block;
+    margin-bottom: 8px;
+
+    color: #2d4f95;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    margin-bottom: 12px;
+
+    color: #1f2937;
+    font-size: 38px;
+    font-weight: 700;
+  }
+
+  p {
+    margin: 0;
+
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================
+   Project Showcase
+========================= */
+
+.project-showcase {
+  overflow: hidden;
+
+  margin-bottom: 45px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow: 0 12px 35px rgba(31, 41, 55, 0.06);
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* =========================
+   Project Visual
+========================= */
+
+.project-visual {
+  position: relative;
+
+  min-height: 480px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 50px;
+
+  overflow: hidden;
+
+  color: #ffffff;
+}
+
+.poc-visual {
+  background: linear-gradient(
+    145deg,
+    #23386d,
+    #4565a8
+  );
+}
+
+.caterxpert-visual {
+  background: linear-gradient(
+    145deg,
+    #263d78,
+    #5271b3
+  );
+}
+
+.visual-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 360px;
+}
+
+.visual-label {
+  display: inline-block;
+
+  margin-bottom: 15px;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  opacity: 0.75;
+}
+
+.visual-content h3 {
+  margin-bottom: 15px;
+
+  color: #ffffff;
+
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.visual-content p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.visual-decoration {
+  position: absolute;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.decoration-one {
+  width: 300px;
+  height: 300px;
+
+  right: -120px;
+  top: -80px;
+}
+
+.decoration-two {
+  width: 220px;
+  height: 220px;
+
+  right: -60px;
+  bottom: -100px;
+}
+
+.module-count {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 35px;
+
+  strong {
+    font-size: 58px;
+    line-height: 1;
+  }
+
+  span {
+    max-width: 100px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+
+/* =========================
+   Project Details
+========================= */
+
+.project-details {
+  padding: 45px 50px;
+}
+
+.project-category {
+  display: inline-block;
+
+  margin-bottom: 10px;
+
+  color: #2d4f95;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-details > h3 {
+  margin-bottom: 15px;
+
+  color: #1f2937;
+
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.project-description {
+  max-width: 700px;
+
+  margin-bottom: 25px;
+
+  color: #64748b;
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.project-details h4 {
+  margin-bottom: 15px;
+
+  color: #1f2937;
+
+  font-size: 17px;
+  font-weight: 650;
+}
+
+/* =========================
+   POC Applications
+========================= */
+
+.project-items {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+
+  margin-bottom: 25px;
+}
+
+.project-item {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 12px 14px;
+
+  border: 1px solid #e6ebf2;
+  border-radius: 8px;
+
+  background: #fafbfd;
+}
+
+.item-icon {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+
+  background: #eef3ff;
+
+  color: #2d4f95;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.project-item h5 {
+  margin: 0 0 3px;
+
+  color: #1f2937;
+
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.project-item p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+/* =========================
+   CaterXpert Modules
+========================= */
+
+.module-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 10px;
+
+  margin-bottom: 25px;
+}
+
+.module-item {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 11px 12px;
+
+  border: 1px solid #e6ebf2;
+  border-radius: 7px;
+
+  background: #fafbfd;
+
+  span {
+    color: #2d4f95;
+
+    font-size: 10px;
+    font-weight: 700;
+  }
+
+  strong {
+    color: #334155;
+
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+.related-title {
+  margin-top: 5px;
+}
+
+.related-products {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-bottom: 25px;
+
+  span {
+    padding: 6px 11px;
+
+    border-radius: 20px;
+
+    background: #eef3ff;
+
+    color: #2d4f95;
+
+    font-size: 11px;
+    font-weight: 600;
+  }
+}
+
+/* =========================
+   Technologies
+========================= */
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #edf0f5;
+
+  span {
+    padding: 6px 11px;
+
+    border: 1px solid #e1e7f0;
+    border-radius: 20px;
+
+    background: #ffffff;
+
+    color: #52627a;
+
+    font-size: 11px;
+    font-weight: 500;
+  }
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 991px) {
+
+  .project-visual {
+    min-height: 350px;
+
+    padding: 40px;
+  }
+
+  .project-details {
+    padding: 40px;
+  }
+
+  .visual-content h3 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .projects-section {
+    padding: 80px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 45px;
+
+    h2 {
+      font-size: 32px;
+    }
+  }
+
+  .project-visual {
+    min-height: 300px;
+
+    padding: 30px;
+  }
+
+  .project-details {
+    padding: 30px 25px;
+  }
+
+  .visual-content h3 {
+    font-size: 32px;
+  }
+
+  .module-grid {
+    grid-template-columns: 1fr;
+  }
+}

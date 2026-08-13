@@ -1,0 +1,32 @@
+.portfolio-navbar {
+  min-height: 72px;
+  background: linear-gradient(90deg, #23386d, #2d4f95);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.12);
+
+  .brand-name {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-link {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    margin-left: 18px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      color: #dbeafe;
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .portfolio-navbar {
+    .nav-link {
+      margin-left: 0;
+      padding: 10px 0;
+    }
+  }
+}
