@@ -27,4 +27,21 @@ import { Contact } from './sections/contact/contact';
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
-export class App {}
+export class App {
+  ngOnInit(): void {
+    if (window.location.hash) {
+      window.history.replaceState(
+        null,
+        '',
+        window.location.pathname + window.location.search
+      );
+    }
+
+    setTimeout(() => {
+      document.getElementById('home')?.scrollIntoView({
+        behavior: 'auto',
+        block: 'start'
+      });
+    });
+  }
+}

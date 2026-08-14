@@ -6,4 +6,10 @@ import { Component } from '@angular/core';
   templateUrl: './navbar.html',
   styleUrl: './navbar.scss',
 })
-export class Navbar {}
+export class Navbar {
+  isMenuOpen = false;
+
+closeMenu(): void {
+  this.isMenuOpen = false;
+}
+}
